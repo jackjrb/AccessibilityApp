@@ -1,10 +1,10 @@
 Projeto criado como prova de conceito do TCC de Jackeline Brito na especialização em Engenharia de Software na USP/ESALQ.
 
-O estudo contou com um [questionário de pesquisa sobre acessibilidade](https://forms.office.com/pages/responsepage.aspx?id=1orxjyM08EuJ05VjH42pJPqPLu2xkLZCgQoQpGkKs_FUQTVSRkJKSVVQNFI3VURBVTQ5UVI4N0hLRS4u&route=shorturl) para deficiêntes visuais.
+APENDICE B - O estudo contou com um [questionário de pesquisa sobre acessibilidade](https://forms.office.com/pages/responsepage.aspx?id=1orxjyM08EuJ05VjH42pJPqPLu2xkLZCgQoQpGkKs_FUQTVSRkJKSVVQNFI3VURBVTQ5UVI4N0hLRS4u&route=shorturl) para deficiêntes visuais.
 
 # Getting Started
 
-> **Note**: A partir dos estudos feitos neste projeto foi criado um [Guia prático de desenvolvimento de acessibilidade em React Native
+> **Note**: APENDICE C - A partir dos estudos feitos neste projeto foi criado um [Guia prático de desenvolvimento de acessibilidade em React Native
 ](https://www.notion.so/Manual-acessibilidade-para-desenvolvedores-utilizando-React-Native-21dd49d7aa2d80a9b9a9e7abab87bb62) beaseado na [WCAG](https://guia-wcag.com/).
 
 O projeto possui 2 branchs
