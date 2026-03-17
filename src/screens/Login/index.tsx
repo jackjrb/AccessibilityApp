@@ -8,6 +8,13 @@ import Checkbox from '../../global/components/checkbox';
 
 const Login = () => {
   console.log('login')
+  const [showSecondButton, setShowSecondButton] = useState(false);
+
+  const showSecondButton = () => {
+    return(
+      <Button text="Entrar" accessibilityLabel='Entrar' accessibilityHint='Faz login e abre tela inicial' />
+    )
+  }
 
     return(
         <View style={styles.container}>
